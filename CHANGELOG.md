@@ -1,5 +1,9 @@
 # Changes
 
+## 1.4.2
+
+- **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).
+
 ## 1.4.1
 
 - **Quest "?" on top:** addons can ask for their pins to lie above DonMap's pins (API 7). Questdon uses it so its "?" stays visible above guild members.
