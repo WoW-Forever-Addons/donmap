@@ -1,5 +1,9 @@
 # Changes
 
+## 1.4.3
+
+- **Note about a newer version:** at the start of the game one line in the chat tells you when another player has a newer version of DonMap. A switch in the options turns it off.
+
 ## 1.4.2
 
 - **Shared Don library:** updated to the current version of the Don addons (number fields in the options, tidier option pages).

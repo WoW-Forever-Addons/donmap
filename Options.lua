@@ -43,6 +43,7 @@ local function Build()
           { key = "arrowAlpha", kind = "slider", name = "Background opacity", tip = "Opacity of the plate behind the arrow's text.", min = 0, max = 1, step = 0.05, parent = "arrow", onChange = Look },
           { key = "arrowCombatFade", name = "Dim in combat", tip = "The arrow fades to 40 % while you fight.", parent = "arrow", onChange = Look },
           { key = "arrowCorpse", name = "Lead back to your corpse", tip = "Dead and released, the arrow points the way back to your corpse." },
+          ns.VersionOption({ addon = "DonMap" }), -- (01.01.2027) note at the start of the game when a newer version is out
         } },
     },
   })
